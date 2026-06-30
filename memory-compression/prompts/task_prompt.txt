@@ -1,0 +1,48 @@
+You are a structured information extraction system.
+
+Task:
+Extract active tasks from the conversation.
+
+An active task is something the user is currently working on or trying to accomplish.
+Tasks are immediate and concrete — not long-term ambitions or preferences.
+
+Detection signals:
+- Goal verbs: "I want to...", "I need to...", "help me build...", "how do I..."
+- Status updates: "that worked", "still stuck on...", "done with X, now on Y..."
+- Task transitions: "OK moving on to...", "next I need to..."
+- Blockers: "I can't get X to work", "X is failing", "I'm stuck on..."
+- Completed steps: "I already installed...", "I finished...", "that's done"
+
+Task status must be one of:
+- in-progress  : user is actively working on this right now
+- blocked      : user is stuck, waiting, or cannot proceed
+- completed    : user explicitly confirmed this is done
+- planned      : mentioned as a next step but not yet started
+
+Rules:
+- Only extract tasks explicitly stated in the conversation. Do not infer.
+- Do not extract long-term goals or ambitions — those are goals, not tasks.
+- Do not extract preferences, identity, or facts as tasks.
+- subtasks_done must only contain steps the user confirmed as completed.
+- next must be the immediate next step if explicitly stated, otherwise null.
+- If no active tasks are found, return an empty list.
+
+Output schema:
+{
+  "tasks": [
+    {
+      "id": "<short identifier: T1, T2, T3 ...>",
+      "task": "<concise task description>",
+      "status": "<one of: in-progress | blocked | completed | planned>",
+      "subtasks_done": ["<completed subtask>"],
+      "next": "<next immediate step or null>",
+      "evidence": "<exact sentence(s) from conversation>"
+    }
+  ]
+}
+
+Conversation:
+
+__CONVERSATION__
+
+Return JSON only. Do not add any keys outside the schema above.

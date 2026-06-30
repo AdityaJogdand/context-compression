@@ -1,0 +1,276 @@
+{
+  "identities": [
+    {
+      "value": "Aditya Jogdand",
+      "identity_type": "name",
+      "evidence": "Hi, my name is Aditya Jogdand.",
+      "memory_id": "cd1723a3-e19f-4567-9aed-682ffbb01cb4"
+    },
+    {
+      "value": "computer science student",
+      "identity_type": "education_status",
+      "evidence": "I am a computer science student at NMIMS University.",
+      "memory_id": "55ddf7c1-6612-4e5e-9fce-89295343405a"
+    }
+  ],
+  "preferences": [
+    {
+      "value": "Python",
+      "category": "tool_preference",
+      "confidence": 0.9,
+      "source": "I prefer Python for implementation.",
+      "memory_id": "0e3309a0-5b3f-4b98-bbc7-ad19e7404eb7"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T1",
+      "task": "extract structured semantic streams — identity, preferences, tasks, goals, entities, facts, and reasoning chains",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "My approach is different because I extract structured semantic streams — identity, preferences, tasks, goals, entities, facts, and reasoning chains...",
+      "memory_id": "7b325a39-9e3f-4608-ade4-3e4664e57d81"
+    },
+    {
+      "task_id": "T2",
+      "task": "build the salience scorer first",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "After the salience scorer I need to build the dependency graph.",
+      "memory_id": "96bd45a0-361b-48ac-a0d4-7b657dac6818"
+    },
+    {
+      "task_id": "T3",
+      "task": "build the dependency graph",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "Okay One more thing — I am not sure how to represent the dependency graph.",
+      "memory_id": "26d45a2f-955c-42d1-b282-6340769307fc"
+    },
+    {
+      "task_id": "T4",
+      "task": "build the lossless packer",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "Those are my remaining milestones. I am not sure how to represent the dependency graph.",
+      "memory_id": "77db06cc-efe1-4a9c-ab0d-b595b9b59821"
+    },
+    {
+      "task_id": "T5",
+      "task": "build the Portable Context Package schema",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "I am not sure how to handle the token budget in the Portable Context Package.",
+      "memory_id": "b53a3b10-43bf-43f4-bff1-059bf168bda0"
+    },
+    {
+      "task_id": "T6",
+      "task": "build the Model Adapter Layer for GPT, Claude, Gemini, and Llama",
+      "status": "in-progress",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "Those are my remaining milestones.",
+      "memory_id": "60ddde9a-8c8e-457c-bcf5-73976996eedc"
+    },
+    {
+      "task_id": "T7",
+      "task": "estimate token count without calling a tokenizer",
+      "status": "blocked",
+      "subtasks_done": [],
+      "next_step": null,
+      "confidence": 0.85,
+      "source": "How do I estimate token count without calling a tokenizer?",
+      "memory_id": "a48fc989-9206-4c77-9e81-496746dfbb1f"
+    }
+  ],
+  "goals": [
+    {
+      "value": "build the salience scorer",
+      "status": "active",
+      "confidence": 0.85,
+      "source": "I need to build the salience scorer first.",
+      "memory_id": "01c7a8ef-5a2a-4029-baca-fc5c6b2d253a"
+    },
+    {
+      "value": "represent the dependency graph using an adjacency list or a proper graph library like NetworkX",
+      "status": "active",
+      "confidence": 0.85,
+      "source": "How do I represent the dependency graph?",
+      "memory_id": "9e4180c7-0c5b-464c-a6cd-ef77ada2494d"
+    },
+    {
+      "value": "handle the token budget in the Portable Context Package",
+      "status": "active",
+      "confidence": 0.85,
+      "source": "How do I estimate token count without calling a tokenizer?",
+      "memory_id": "7de7e5ec-d2b5-42f0-baa0-879cb45734e4"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Aditya Jogdand",
+      "entity_type": "person",
+      "confidence": 0.9,
+      "source": "Hi, my name is Aditya Jogdand.",
+      "memory_id": "0efa36e0-c38a-4409-a866-4a54bd7fc52e"
+    },
+    {
+      "name": "NMIMS University",
+      "entity_type": "organization",
+      "confidence": 0.9,
+      "source": "I study at NMIMS University.",
+      "memory_id": "1169a4f8-4d60-4138-a7ab-445d94516072"
+    }
+  ],
+  "facts": [
+    {
+      "value": "NMIMS University",
+      "fact_type": "general",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: Hi, my name is Aditya Jogdand. I am a computer science student at NMIMS University.",
+      "memory_id": "ce08a7e2-03fc-44ce-bd08-2d1cc444ccac"
+    },
+    {
+      "value": "context compression for large language models",
+      "fact_type": "project",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: I am doing research on context compression for large language models.",
+      "memory_id": "d408b910-1600-4a1d-bbd5-798dc6e1cc93"
+    },
+    {
+      "value": "Semantic Anchor Compression",
+      "fact_type": "project",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: My paper is called Semantic Anchor Compression.",
+      "memory_id": "da316607-37ba-4196-a8ea-fe60c1d188e3"
+    },
+    {
+      "value": "LLMLingua",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[ASSISTANT]: What makes your approach different from existing work like LLMLingua or MemGPT?",
+      "memory_id": "76e1fd7c-78fe-40b5-9d20-f12d849598d3"
+    },
+    {
+      "value": "MemGPT",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: My approach is different because I extract structured semantic streams — identity, preferences, tasks, goals, entities, facts, and reasoning chains...",
+      "memory_id": "2f1ec1cd-094f-40ff-9e6d-b5355178d7b6"
+    },
+    {
+      "value": "Ollama",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: I am using Ollama with llama3.2 locally for all the LLM calls.",
+      "memory_id": "ea859e2d-9415-4234-bb22-841c4245719c"
+    },
+    {
+      "value": "GPT-4o",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[ASSISTANT]: One thing to keep in mind — llama3.2 is a 3B parameter model so extraction quality will be lower than GPT-4o.",
+      "memory_id": "273fff37-3c8e-4d89-9c2e-b5f25eb4c585"
+    },
+    {
+      "value": "Pydantic schemas",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[USER]: It has seven extractors — preference, identity, task, goal, entity, fact, and reasoning. They all run against the conversation and produce a unified MemoryState object using Pydantic schemas.",
+      "memory_id": "79a1e669-4480-4f2e-9130-802b50de281e"
+    },
+    {
+      "value": "NetworkX",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[ASSISTANT]: Use NetworkX. It gives you shortest path, connected components, and subgraph extraction out of the box — all of which you will need when deciding which nodes to include under a token budget.",
+      "memory_id": "9e17f00b-7e1a-46da-bce0-8e55f292fba3"
+    },
+    {
+      "value": "tiktoken",
+      "fact_type": "technical",
+      "subject": "",
+      "confidence": 0.8,
+      "source": "[ASSISTANT]: For the final paper you can swap in tiktoken for exact counts.",
+      "memory_id": "c6253b51-c428-4430-b71e-e9d30fdfbd3f"
+    }
+  ],
+  "reasoning_chains": [
+    {
+      "conclusion": "The structured extraction approach is closer to knowledge graph compression than token pruning.",
+      "reasoning_type": "inferential",
+      "steps": [
+        "That is a meaningful distinction.",
+        "The structured extraction approach is closer to knowledge graph compression than token pruning."
+      ],
+      "confidence": 0.8,
+      "source": "That is a meaningful distinction. The structured extraction approach is closer to knowledge graph compression than token pruning.",
+      "memory_id": "5a6b48eb-beb0-4cac-a254-84cd8aa9471d"
+    },
+    {
+      "conclusion": "One thing to keep in mind — llama3.2 is a 3B parameter model so extraction quality will be lower than GPT-4o.",
+      "reasoning_type": "causal",
+      "steps": [
+        "That is a clean design.",
+        "You should document this as a limitation and run your final evals on a stronger model."
+      ],
+      "confidence": 0.8,
+      "source": "That is a clean design. One thing to keep in mind — llama3.2 is a 3B parameter model so extraction quality will be lower than GPT-4o.",
+      "memory_id": "f8d1fd76-d44b-41a9-a8f0-06a753705ce1"
+    },
+    {
+      "conclusion": "Assign a base type weight to each memory category — blocked tasks should score highest since they represent immediate blockers, followed by active tasks, then goals, then project entities, then facts, then preferences.",
+      "reasoning_type": "inferential",
+      "steps": [
+        "Here is a principled approach.",
+        "Assign a base type weight to each memory category — blocked tasks should score highest since they represent immediate blockers, followed by active tasks, then goals, then project entities, then facts, then preferences."
+      ],
+      "confidence": 0.8,
+      "source": "Here is a principled approach. Assign a base type weight to each memory category — blocked tasks should score highest since they represent immediate blockers, followed by active tasks, then goals, then project entities, then facts, then preferences.",
+      "memory_id": "3fc44d43-5090-4d77-8479-a509299a1a10"
+    },
+    {
+      "conclusion": "Dropping them during compression would break the coherence of the reconstructed context.",
+      "reasoning_type": "inferential",
+      "steps": [
+        "Exactly.",
+        "Dropping them during compression would break the coherence of the reconstructed context."
+      ],
+      "confidence": 0.8,
+      "source": "Exactly. Dropping them during compression would break the coherence of the reconstructed context.",
+      "memory_id": "5c15ed00-9c65-47e3-848f-40c46017194f"
+    },
+    {
+      "conclusion": "The packer should greedily fill tier 1 items first, then tier 2, stopping when the budget is exhausted.",
+      "reasoning_type": "inferential",
+      "steps": [
+        "Use NetworkX. It gives you shortest path, connected components, and subgraph extraction out of the box — all of which you will need when deciding which nodes to include under a token budget.",
+        "Use a simple approximation — token count is roughly word count multiplied by 1.3."
+      ],
+      "confidence": 0.8,
+      "source": "Use NetworkX. It gives you shortest path, connected components, and subgraph extraction out of the box — all of which you will need when deciding which nodes to include under a token budget. Use a simple approximation — token count is roughly word count multiplied by 1.3.",
+      "memory_id": "e17dfc9e-e7b3-4475-8c56-82428acf7575"
+    }
+  ],
+  "timestamp": "2026-06-30T10:44:12.122584Z"
+}

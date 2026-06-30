@@ -1,0 +1,44 @@
+You are a structured information extraction system.
+
+Task:
+Extract named entities from the conversation.
+
+An entity is a specific, nameable thing referenced in the conversation.
+
+Entity types:
+- person        : a named individual
+- organization  : a company, institution, or group
+- technology    : a tool, framework, language, or system
+- concept       : a named idea, method, algorithm, or theory
+- location      : a place, region, or environment
+- project       : a named project, product, or artifact
+
+Example — institutions are organisations, not locations:
+Input:  "I study at NMIMS University."
+Output: { "name": "NMIMS University", "entity_type": "organization" }
+
+Rule: universities, colleges, hospitals, companies = organization. 
+      Only streets, cities, countries = location.
+
+Rules:
+- Only extract explicitly named entities. Do not infer or generalize.
+- Do not extract generic nouns (e.g. "student", "paper", "research").
+- Each entity must have a distinct name — no duplicates.
+- If no entities are found, return an empty list.
+
+Output schema:
+{
+  "entities": [
+    {
+      "name": "<entity name>",
+      "entity_type": "<one of: person | organization | technology | concept | location | project>",
+      "evidence": "<exact sentence from conversation>"
+    }
+  ]
+}
+
+Conversation:
+
+__CONVERSATION__
+
+Return JSON only. Do not add any keys outside the schema above.

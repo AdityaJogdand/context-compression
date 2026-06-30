@@ -1,0 +1,262 @@
+{
+  "nodes": [
+    {
+      "id": "cd1723a3-e19f-4567-9aed-682ffbb01cb4",
+      "type": "identity",
+      "label": "Aditya Jogdand",
+      "tier": 0
+    },
+    {
+      "id": "55ddf7c1-6612-4e5e-9fce-89295343405a",
+      "type": "identity",
+      "label": "computer science student",
+      "tier": 0
+    },
+    {
+      "id": "0e3309a0-5b3f-4b98-bbc7-ad19e7404eb7",
+      "type": "preference",
+      "label": "Python",
+      "tier": 0
+    },
+    {
+      "id": "7b325a39-9e3f-4608-ade4-3e4664e57d81",
+      "type": "task",
+      "label": "extract structured semantic streams \u2014 identity, preferences,",
+      "tier": 0
+    },
+    {
+      "id": "96bd45a0-361b-48ac-a0d4-7b657dac6818",
+      "type": "task",
+      "label": "build the salience scorer first",
+      "tier": 0
+    },
+    {
+      "id": "26d45a2f-955c-42d1-b282-6340769307fc",
+      "type": "task",
+      "label": "build the dependency graph",
+      "tier": 0
+    },
+    {
+      "id": "77db06cc-efe1-4a9c-ab0d-b595b9b59821",
+      "type": "task",
+      "label": "build the lossless packer",
+      "tier": 0
+    },
+    {
+      "id": "b53a3b10-43bf-43f4-bff1-059bf168bda0",
+      "type": "task",
+      "label": "build the Portable Context Package schema",
+      "tier": 0
+    },
+    {
+      "id": "60ddde9a-8c8e-457c-bcf5-73976996eedc",
+      "type": "task",
+      "label": "build the Model Adapter Layer for GPT, Claude, Gemini, and L",
+      "tier": 0
+    },
+    {
+      "id": "a48fc989-9206-4c77-9e81-496746dfbb1f",
+      "type": "task",
+      "label": "estimate token count without calling a tokenizer",
+      "tier": 0
+    },
+    {
+      "id": "01c7a8ef-5a2a-4029-baca-fc5c6b2d253a",
+      "type": "goal",
+      "label": "build the salience scorer",
+      "tier": 0
+    },
+    {
+      "id": "9e4180c7-0c5b-464c-a6cd-ef77ada2494d",
+      "type": "goal",
+      "label": "represent the dependency graph using an adjacency list or a ",
+      "tier": 0
+    },
+    {
+      "id": "7de7e5ec-d2b5-42f0-baa0-879cb45734e4",
+      "type": "goal",
+      "label": "handle the token budget in the Portable Context Package",
+      "tier": 0
+    },
+    {
+      "id": "0efa36e0-c38a-4409-a866-4a54bd7fc52e",
+      "type": "entity",
+      "label": "Aditya Jogdand",
+      "tier": 0
+    },
+    {
+      "id": "1169a4f8-4d60-4138-a7ab-445d94516072",
+      "type": "entity",
+      "label": "NMIMS University",
+      "tier": 0
+    },
+    {
+      "id": "ce08a7e2-03fc-44ce-bd08-2d1cc444ccac",
+      "type": "fact",
+      "label": "NMIMS University",
+      "tier": 0
+    },
+    {
+      "id": "d408b910-1600-4a1d-bbd5-798dc6e1cc93",
+      "type": "fact",
+      "label": "context compression for large language models",
+      "tier": 0
+    },
+    {
+      "id": "da316607-37ba-4196-a8ea-fe60c1d188e3",
+      "type": "fact",
+      "label": "Semantic Anchor Compression",
+      "tier": 0
+    },
+    {
+      "id": "76e1fd7c-78fe-40b5-9d20-f12d849598d3",
+      "type": "fact",
+      "label": "LLMLingua",
+      "tier": 0
+    },
+    {
+      "id": "2f1ec1cd-094f-40ff-9e6d-b5355178d7b6",
+      "type": "fact",
+      "label": "MemGPT",
+      "tier": 0
+    },
+    {
+      "id": "ea859e2d-9415-4234-bb22-841c4245719c",
+      "type": "fact",
+      "label": "Ollama",
+      "tier": 0
+    },
+    {
+      "id": "273fff37-3c8e-4d89-9c2e-b5f25eb4c585",
+      "type": "fact",
+      "label": "GPT-4o",
+      "tier": 0
+    },
+    {
+      "id": "79a1e669-4480-4f2e-9130-802b50de281e",
+      "type": "fact",
+      "label": "Pydantic schemas",
+      "tier": 0
+    },
+    {
+      "id": "9e17f00b-7e1a-46da-bce0-8e55f292fba3",
+      "type": "fact",
+      "label": "NetworkX",
+      "tier": 0
+    },
+    {
+      "id": "c6253b51-c428-4430-b71e-e9d30fdfbd3f",
+      "type": "fact",
+      "label": "tiktoken",
+      "tier": 0
+    },
+    {
+      "id": "5a6b48eb-beb0-4cac-a254-84cd8aa9471d",
+      "type": "reasoning",
+      "label": "The structured extraction approach is closer to knowledge gr",
+      "tier": 0
+    },
+    {
+      "id": "f8d1fd76-d44b-41a9-a8f0-06a753705ce1",
+      "type": "reasoning",
+      "label": "One thing to keep in mind \u2014 llama3.2 is a 3B parameter model",
+      "tier": 0
+    },
+    {
+      "id": "3fc44d43-5090-4d77-8479-a509299a1a10",
+      "type": "reasoning",
+      "label": "Assign a base type weight to each memory category \u2014 blocked ",
+      "tier": 0
+    },
+    {
+      "id": "5c15ed00-9c65-47e3-848f-40c46017194f",
+      "type": "reasoning",
+      "label": "Dropping them during compression would break the coherence o",
+      "tier": 0
+    },
+    {
+      "id": "e17dfc9e-e7b3-4475-8c56-82428acf7575",
+      "type": "reasoning",
+      "label": "The packer should greedily fill tier 1 items first, then tie",
+      "tier": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "cd1723a3-e19f-4567-9aed-682ffbb01cb4",
+      "target": "0efa36e0-c38a-4409-a866-4a54bd7fc52e",
+      "type": "requires",
+      "reason": "identity mentions entity 'aditya jogdand'"
+    },
+    {
+      "source": "55ddf7c1-6612-4e5e-9fce-89295343405a",
+      "target": "1169a4f8-4d60-4138-a7ab-445d94516072",
+      "type": "requires",
+      "reason": "identity mentions entity 'nmims university'"
+    },
+    {
+      "source": "ce08a7e2-03fc-44ce-bd08-2d1cc444ccac",
+      "target": "0efa36e0-c38a-4409-a866-4a54bd7fc52e",
+      "type": "requires",
+      "reason": "fact mentions entity 'aditya jogdand'"
+    },
+    {
+      "source": "ce08a7e2-03fc-44ce-bd08-2d1cc444ccac",
+      "target": "1169a4f8-4d60-4138-a7ab-445d94516072",
+      "type": "requires",
+      "reason": "fact mentions entity 'nmims university'"
+    },
+    {
+      "source": "3fc44d43-5090-4d77-8479-a509299a1a10",
+      "target": "7b325a39-9e3f-4608-ade4-3e4664e57d81",
+      "type": "supports",
+      "reason": "reasoning overlaps with task: {'facts', 'entities', 'goals', 'tasks'}"
+    }
+  ],
+  "must_include": [
+    "96bd45a0-361b-48ac-a0d4-7b657dac6818",
+    "b53a3b10-43bf-43f4-bff1-059bf168bda0",
+    "e17dfc9e-e7b3-4475-8c56-82428acf7575",
+    "3fc44d43-5090-4d77-8479-a509299a1a10",
+    "9e4180c7-0c5b-464c-a6cd-ef77ada2494d",
+    "7b325a39-9e3f-4608-ade4-3e4664e57d81",
+    "26d45a2f-955c-42d1-b282-6340769307fc",
+    "0efa36e0-c38a-4409-a866-4a54bd7fc52e",
+    "f8d1fd76-d44b-41a9-a8f0-06a753705ce1",
+    "5a6b48eb-beb0-4cac-a254-84cd8aa9471d",
+    "a48fc989-9206-4c77-9e81-496746dfbb1f",
+    "5c15ed00-9c65-47e3-848f-40c46017194f",
+    "60ddde9a-8c8e-457c-bcf5-73976996eedc",
+    "77db06cc-efe1-4a9c-ab0d-b595b9b59821"
+  ],
+  "anchors": [
+    {
+      "id": "0efa36e0-c38a-4409-a866-4a54bd7fc52e",
+      "label": "Aditya Jogdand",
+      "type": "entity",
+      "in_degree": 2,
+      "tier": 0
+    },
+    {
+      "id": "1169a4f8-4d60-4138-a7ab-445d94516072",
+      "label": "NMIMS University",
+      "type": "entity",
+      "in_degree": 2,
+      "tier": 0
+    },
+    {
+      "id": "7b325a39-9e3f-4608-ade4-3e4664e57d81",
+      "label": "extract structured semantic streams \u2014 identity, preferences,",
+      "type": "task",
+      "in_degree": 1,
+      "tier": 0
+    }
+  ],
+  "promoted_nodes": [],
+  "edge_summary": {
+    "total": 5,
+    "requires": 4,
+    "supports": 1,
+    "contradicts": 0
+  }
+}

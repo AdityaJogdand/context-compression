@@ -1,0 +1,42 @@
+You are a structured information extraction system.
+
+Task:
+Extract objective facts stated in the conversation.
+
+A fact is a concrete, verifiable statement about the user, their project,
+or the technologies they work with.
+
+Fact types:
+- personal   : facts about the user's background or situation
+- technical  : facts about tools, systems, or technologies
+- project    : facts about a specific project or work being done
+- general    : any other verifiable statement
+
+Rules:
+- Only extract what is explicitly stated. Do not infer or assume.
+- Facts must be stated as assertions, not questions or intentions.
+- Do not extract advice or recommendations directed at the user.
+- Do not extract instructions or suggestions from the assistant.
+- Do not extract opinions or evaluations about the user's work.
+- Do not extract questions asked by either party.
+- Do not extract name, role, or education — those belong to identity.
+- Do not extract preferences or opinions — those belong to preferences.
+- If no facts are found, return an empty list.
+
+Output schema:
+{
+  "facts": [
+    {
+      "value": "<concise factual statement>",
+      "fact_type": "<one of: personal | technical | project | general>",
+      "subject": "<what or who the fact is about>",
+      "evidence": "<exact sentence from conversation>"
+    }
+  ]
+}
+
+Conversation:
+
+__CONVERSATION__
+
+Return JSON only. Do not add any keys outside the schema above.
